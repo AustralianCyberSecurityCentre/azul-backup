@@ -6,7 +6,7 @@ go 1.27.3
 
 require (
 	github.com/AustralianCyberSecurityCentre/azul-bedrock/v13 v13.0.86
-	github.com/go-viper/mapstructure/v2 v2.5.0
+	github.com/go-viper/mapstructure/v2 v2.6.0
 	github.com/hashicorp/golang-lru/v2 v2.0.7
 	github.com/prometheus/client_golang v1.25.0
 	github.com/spf13/cobra v1.10.2
